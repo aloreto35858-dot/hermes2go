@@ -5,10 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hermes2Go: Your Campus Messengers</title>
   <!-- Custom Circular Winged-Satchel Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Ccircle cx='200' cy='200' r='190' fill='%23FAF4C8' stroke='%236B1214' stroke-width='8'/%3E%3Cpath d='M165,205 C115,180 70,130 55,60 C80,95 110,120 155,140 Z' fill='%23FFFFFF' stroke='%23D4AF37' stroke-width='2'/%3E%3Cpath d='M235,205 C285,180 330,130 345,60 C320,95 290,120 245,140 Z' fill='%23FFFFFF' stroke='%23D4AF37' stroke-width='2'/%3E%3Crect x='140' y='175' width='120' height='95' rx='8' fill='%235B1113'/%3E%3Crect x='140' y='188' width='120' height='5' fill='%23E5B822'/%3E%3Crect x='140' y='255' width='120' height='5' fill='%23E5B822'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Ccircle cx='200' cy='200' r='190' fill='%23FAF4C8' stroke='%235B1113' stroke-width='8'/%3E%3Cpath d='M165,205 C115,180 70,130 55,60 C80,95 110,120 155,140 Z' fill='%23FFFFFF' stroke='%23D4AF37' stroke-width='2'/%3E%3Cpath d='M235,205 C285,180 330,130 345,60 C320,95 290,120 245,140 Z' fill='%23FFFFFF' stroke='%23D4AF37' stroke-width='2'/%3E%3Crect x='140' y='175' width='120' height='95' rx='8' fill='%235B1113'/%3E%3Crect x='140' y='188' width='120' height='5' fill='%23E5B822'/%3E%3Crect x='140' y='255' width='120' height='5' fill='%23E5B822'/%3E%3C/svg%3E" />
   <style>
     :root {
-      /* Rich Crimson Maroon & Warm Cream Palette inspired by the Hermes 2-Go Emblem */
       --maroon-deep: #4a0b0d;
       --maroon-dark: #681214;
       --maroon-main: #7e171a;
@@ -34,7 +33,6 @@
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      /* Deep crimson maroon background matching the logo backdrop */
       background: radial-gradient(circle at 50% 18%, #85181b 0%, var(--maroon-dark) 52%, var(--maroon-deep) 100%);
       color: var(--text-dark);
       min-height: 100vh;
@@ -67,10 +65,10 @@
     }
 
     .brand-logo {
-      width: 52px;
-      height: 52px;
+      width: 56px;
+      height: 56px;
       flex-shrink: 0;
-      filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.4));
+      filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.45));
       transition: transform 0.2s ease;
     }
 
@@ -149,17 +147,19 @@
       border-top: 6px solid var(--gold-bright);
       border-radius: 22px;
       padding: 32px 28px;
-      max-width: 450px;
+      max-width: 455px;
       width: 100%;
       text-align: center;
       box-shadow: var(--shadow-card);
     }
 
     .hero-emblem {
-      width: 185px;
-      height: 185px;
+      width: 215px;
+      height: 215px;
       margin: 0 auto 14px;
-      filter: drop-shadow(0 10px 18px rgba(74, 11, 13, 0.28));
+      display: block;
+      overflow: visible;
+      filter: drop-shadow(0 12px 22px rgba(58, 7, 9, 0.35));
     }
 
     .pill-tag {
@@ -673,86 +673,128 @@
 </head>
 <body>
 
-  <!-- Reusable SVG Emblem Matching the Circular Winged-Satchel HERMES 2-GO Logo -->
+  <!-- High-Detail Reusable SVG Emblem Matching the Circular Winged-Satchel HERMES 2-GO Logo -->
   <svg xmlns="http://www.w3.org/2000/svg" style="display:none;">
-    <symbol id="hermes2go-emblem" viewBox="0 0 400 400">
+    <symbol id="hermes2go-emblem" viewBox="-30 -25 460 450">
       <defs>
-        <path id="topTextArc" d="M 85,155 A 128,128 0 0,1 315,155" />
-        <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
-          <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#3b0a0b" flood-opacity="0.3" />
+        <path id="hermesArcPath" d="M 78,136 A 145,135 0 0,1 322,136" />
+        <linearGradient id="goldBarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#D49B27" />
+          <stop offset="50%" stop-color="#FFE066" />
+          <stop offset="100%" stop-color="#D49B27" />
+        </linearGradient>
+        <linearGradient id="satchelLeather" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#6B1417" />
+          <stop offset="100%" stop-color="#480A0C" />
+        </linearGradient>
+        <linearGradient id="flapLeather" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#7D191D" />
+          <stop offset="100%" stop-color="#560E10" />
+        </linearGradient>
+        <filter id="emblemDrop" x="-15%" y="-15%" width="130%" height="130%">
+          <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#290405" flood-opacity="0.42" />
+        </filter>
+        <filter id="wingShadow" x="-10%" y="-10%" width="120%" height="120%">
+          <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#4A2C0A" flood-opacity="0.28" />
         </filter>
       </defs>
 
-      <!-- Cream Circular Background -->
-      <circle cx="200" cy="200" r="192" fill="#FAF4C8" stroke="#D4AF37" stroke-width="4" />
+      <!-- Cream Circular Disc -->
+      <circle cx="200" cy="200" r="192" fill="#FAF4C8" filter="url(#emblemDrop)" />
 
-      <!-- Symmetrical Layered Wings -->
-      <g filter="url(#softShadow)">
-        <!-- Left Wing Outer White Feathers -->
-        <path d="M168,200 C125,165 92,115 80,55 C106,90 135,118 172,145 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
-        <path d="M164,210 C115,180 78,135 66,85 C96,115 128,140 168,162 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
-        <path d="M160,220 C110,198 72,162 58,120 C90,145 125,165 165,180 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
-        <path d="M158,232 C112,218 78,192 65,158 C95,175 128,190 162,200 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
-        <path d="M158,244 C118,238 88,220 78,194 C105,206 132,216 160,222 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
-        <path d="M160,256 C128,255 102,245 94,226 C116,232 138,238 162,242 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
-        <path d="M164,268 C138,272 118,266 112,252 C130,255 148,258 166,260 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
-        <path d="M172,278 C154,295 142,315 138,332 C152,315 165,296 178,278 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
+      <!-- Symmetrical Layered Wings Extending Outside the Disc -->
+      <g filter="url(#wingShadow)">
+        <!-- LEFT WING -->
+        <!-- Outer White Primary Feathers -->
+        <path d="M168,195 C118,150 75,85 52,12 C86,52 128,105 174,165 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M165,204 C108,165 60,108 38,44 C78,82 124,132 170,180 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M162,213 C102,182 54,135 32,80 C74,114 120,156 167,194 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M160,222 C100,200 54,162 34,116 C76,144 120,178 164,207 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M158,232 C102,218 60,188 42,150 C82,172 122,198 162,220 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M158,242 C108,236 72,214 58,184 C94,200 128,218 160,232 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M160,252 C118,252 88,238 76,214 C106,225 134,236 162,244 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M164,262 C130,266 104,256 96,238 C120,245 142,252 165,256 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <!-- Lower Tail Feathers Left -->
+        <path d="M174,274 C158,298 144,322 136,342 C154,322 168,298 182,274 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M184,276 C172,302 162,326 156,344 C170,324 182,300 192,276 Z" fill="#E3B954" />
 
-        <!-- Left Wing Inner Golden Accents -->
-        <path d="M166,195 C132,165 108,128 98,88 C120,115 142,138 170,158 Z" fill="#DFB858" />
-        <path d="M162,212 C125,190 96,160 85,126 C110,148 136,166 165,182 Z" fill="#D4A63E" />
-        <path d="M160,230 C126,216 102,195 92,168 C115,184 138,196 162,208 Z" fill="#DFB858" />
-        <path d="M164,250 C138,244 118,232 110,214 C128,222 146,230 165,236 Z" fill="#D4A63E" />
+        <!-- Inner Golden-Tan Secondary Feathers Left -->
+        <path d="M168,194 C126,158 92,110 74,56 C102,92 134,134 172,176 Z" fill="#DFB654" />
+        <path d="M164,208 C118,178 82,138 64,92 C96,124 130,158 168,192 Z" fill="#D5A63E" />
+        <path d="M161,222 C116,200 82,168 66,128 C98,154 130,182 165,208 Z" fill="#E4BE62" />
+        <path d="M160,236 C120,222 90,196 78,164 C106,184 134,204 163,222 Z" fill="#D5A63E" />
+        <path d="M162,250 C130,244 106,226 96,200 C118,214 140,228 164,238 Z" fill="#DFB654" />
 
-        <!-- Right Wing Outer White Feathers -->
-        <path d="M232,200 C275,165 308,115 320,55 C294,90 265,118 228,145 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
-        <path d="M236,210 C285,180 322,135 334,85 C304,115 272,140 232,162 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
-        <path d="M240,220 C290,198 328,162 342,120 C310,145 275,165 235,180 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
-        <path d="M242,232 C288,218 322,192 335,158 C305,175 272,190 238,200 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
-        <path d="M242,244 C282,238 312,220 322,194 C295,206 268,216 240,222 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
-        <path d="M240,256 C272,255 298,245 306,226 C284,232 262,238 238,242 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
-        <path d="M236,268 C262,272 282,266 288,252 C270,255 252,258 234,260 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
-        <path d="M228,278 C246,295 258,315 262,332 C248,315 235,296 222,278 Z" fill="#FFFFFF" stroke="#C5A028" stroke-width="1.5" />
+        <!-- Fine Gold Filigree Accent Wisps Left -->
+        <g stroke="#D9A826" stroke-width="1.8" fill="none" stroke-linecap="round">
+          <path d="M132,188 C82,165 40,136 10,104" />
+          <path d="M128,196 C78,178 36,154 6,126" />
+          <path d="M125,204 C78,190 38,170 10,146" />
+          <path d="M124,212 C82,202 46,186 20,166" />
+        </g>
 
-        <!-- Right Wing Inner Golden Accents -->
-        <path d="M234,195 C268,165 292,128 302,88 C280,115 258,138 230,158 Z" fill="#DFB858" />
-        <path d="M238,212 C275,190 304,160 315,126 C290,148 264,166 235,182 Z" fill="#D4A63E" />
-        <path d="M240,230 C274,216 298,195 308,168 C285,184 262,196 238,208 Z" fill="#DFB858" />
-        <path d="M236,250 C262,244 282,232 290,214 C272,222 254,230 235,236 Z" fill="#D4A63E" />
+        <!-- RIGHT WING (Mirrored) -->
+        <!-- Outer White Primary Feathers -->
+        <path d="M232,195 C282,150 325,85 348,12 C314,52 272,105 226,165 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M235,204 C292,165 340,108 362,44 C322,82 276,132 230,180 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M238,213 C298,182 346,135 368,80 C326,114 280,156 233,194 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M240,222 C300,200 346,162 366,116 C324,144 280,178 236,207 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M242,232 C298,218 340,188 358,150 C318,172 278,198 238,220 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M242,242 C292,236 328,214 342,184 C306,200 272,218 240,232 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M240,252 C282,252 312,238 324,214 C294,225 266,236 238,244 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M236,262 C270,266 296,256 304,238 C280,245 258,252 235,256 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <!-- Lower Tail Feathers Right -->
+        <path d="M226,274 C242,298 256,322 264,342 C246,322 232,298 218,274 Z" fill="#FFFFFF" stroke="#D2B46C" stroke-width="1.2" />
+        <path d="M216,276 C228,302 238,326 244,344 C230,324 218,300 208,276 Z" fill="#E3B954" />
+
+        <!-- Inner Golden-Tan Secondary Feathers Right -->
+        <path d="M232,194 C274,158 308,110 326,56 C298,92 266,134 228,176 Z" fill="#DFB654" />
+        <path d="M236,208 C282,178 318,138 336,92 C304,124 270,158 232,192 Z" fill="#D5A63E" />
+        <path d="M239,222 C284,200 318,168 334,128 C302,154 270,182 235,208 Z" fill="#E4BE62" />
+        <path d="M240,236 C280,222 310,196 322,164 C294,184 266,204 237,222 Z" fill="#D5A63E" />
+        <path d="M238,250 C270,244 294,226 304,200 C282,214 260,228 236,238 Z" fill="#DFB654" />
+
+        <!-- Fine Gold Filigree Accent Wisps Right -->
+        <g stroke="#D9A826" stroke-width="1.8" fill="none" stroke-linecap="round">
+          <path d="M268,188 C318,165 360,136 390,104" />
+          <path d="M272,196 C322,178 364,154 394,126" />
+          <path d="M275,204 C322,190 362,170 390,146" />
+          <path d="M276,212 C318,202 354,186 380,166" />
+        </g>
       </g>
 
-      <!-- Fine Golden Feather Filigree Lines -->
-      <g stroke="#D4AF37" stroke-width="1.6" fill="none" opacity="0.85">
-        <path d="M135,185 Q90,165 52,135" />
-        <path d="M132,195 Q85,180 48,155" />
-        <path d="M265,185 Q310,165 348,135" />
-        <path d="M268,195 Q315,180 352,155" />
-      </g>
-
-      <!-- Curved "HERMES" Header Text -->
-      <text font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#8B1E22" stroke="#E5B822" stroke-width="1.2" letter-spacing="3">
-        <textPath href="#topTextArc" startOffset="50%" text-anchor="middle">HERMES</textPath>
+      <!-- Top Curved Serif "HERMES" with Gold Outline -->
+      <text font-family="Georgia, 'Times New Roman', serif" font-size="47" font-weight="bold" fill="#84181B" stroke="#E8BF42" stroke-width="1.5" paint-order="stroke" letter-spacing="3.5" filter="url(#wingShadow)">
+        <textPath href="#hermesArcPath" startOffset="50%" text-anchor="middle">HERMES</textPath>
       </text>
 
-      <!-- Center Maroon Messenger Satchel -->
-      <g filter="url(#softShadow)">
-        <!-- Left & Right Leather Straps -->
-        <path d="M142,202 C126,222 124,258 142,268" fill="none" stroke="#3D0B0C" stroke-width="8" stroke-linecap="round" />
-        <path d="M258,202 C274,222 276,258 258,268" fill="none" stroke="#3D0B0C" stroke-width="8" stroke-linecap="round" />
-        <!-- Bag Body -->
-        <rect x="140" y="184" width="120" height="92" rx="6" fill="#5B1113" stroke="#2D0708" stroke-width="2" />
-        <!-- Top Flap -->
-        <path d="M140,184 H260 V206 L254,210 H146 L140,206 Z" fill="#6E1619" stroke="#2D0708" stroke-width="1.5" />
-        <!-- Gold Trim Stripes -->
-        <rect x="141" y="198" width="118" height="4" fill="#E5B822" />
-        <rect x="141" y="264" width="118" height="4" fill="#E5B822" />
-        <!-- Strap Rings -->
-        <circle cx="140" cy="202" r="4" fill="#B5B5B5" stroke="#333" stroke-width="1" />
-        <circle cx="260" cy="202" r="4" fill="#B5B5B5" stroke="#333" stroke-width="1" />
+      <!-- Center Maroon Leather Messenger Satchel -->
+      <g filter="url(#wingShadow)">
+        <!-- Left & Right Draped Leather Shoulder Straps -->
+        <path d="M136,196 C120,220 118,262 136,271" fill="none" stroke="#360708" stroke-width="9" stroke-linecap="round" />
+        <path d="M136,196 C122,220 120,260 136,270" fill="none" stroke="#6B1417" stroke-width="5" stroke-linecap="round" />
+
+        <path d="M264,196 C280,220 282,262 264,271" fill="none" stroke="#360708" stroke-width="9" stroke-linecap="round" />
+        <path d="M264,196 C278,220 280,260 264,270" fill="none" stroke="#6B1417" stroke-width="5" stroke-linecap="round" />
+
+        <!-- Main Satchel Body -->
+        <rect x="134" y="182" width="132" height="96" rx="5" fill="url(#satchelLeather)" stroke="#2A0506" stroke-width="2" />
+
+        <!-- Top Overlapping Satchel Flap -->
+        <path d="M133,182 H267 V205 L261,209 H139 L133,205 Z" fill="url(#flapLeather)" stroke="#2A0506" stroke-width="1.8" />
+
+        <!-- Gold Metallic Trim Stripes on Flap & Bottom Edge -->
+        <rect x="135" y="191" width="130" height="3.5" fill="url(#goldBarGrad)" />
+        <rect x="135" y="198" width="130" height="3" fill="url(#goldBarGrad)" />
+        <rect x="135" y="267" width="130" height="4" fill="url(#goldBarGrad)" />
+
+        <!-- Metallic Strap D-Rings & Clasps -->
+        <rect x="130" y="193" width="6" height="10" rx="2" fill="#D0D0D0" stroke="#333" stroke-width="1.2" />
+        <rect x="264" y="193" width="6" height="10" rx="2" fill="#D0D0D0" stroke="#333" stroke-width="1.2" />
       </g>
 
-      <!-- Bottom "2-GO" Text -->
-      <text x="200" y="346" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="bold" fill="#8B1E22" stroke="#E5B822" stroke-width="1.2" letter-spacing="2">
+      <!-- Bottom Serif "2-GO" with Gold Outline -->
+      <text x="200" y="346" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="bold" fill="#84181B" stroke="#E8BF42" stroke-width="1.5" paint-order="stroke" letter-spacing="2.5" filter="url(#wingShadow)">
         2-GO
       </text>
     </symbol>
@@ -797,7 +839,7 @@
         <form onsubmit="handleRecipientSubmit(event)">
           <div class="form-group">
             <label for="fullName">Full Name *</label>
-            <input type="text" id="fullName" placeholder="Arjay Cute Loreto" required />
+            <input type="text" id="fullName" placeholder="e.g., Arjay Cute Loreto" required />
           </div>
           <div class="form-group">
             <label for="sectionRoom">Section / Grade / Room *</label>
